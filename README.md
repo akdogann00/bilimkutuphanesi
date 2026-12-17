@@ -1,3 +1,3 @@
 # My School Projects
 
-This repository contains my school projects.
+This repository contains My SQL SCHOOL PROJECT
