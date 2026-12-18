@@ -1,3 +1,10 @@
-# My School Projects
+## Bilim Kitapları Projesi
 
-This repository contains My SQL School project
+Bu repository'de bilim kitapları projesi içermektedir
+
+# Nasıl Açarım
+
+Bu dosyayı açmak için MySQL tavsiye edilir
+
+
+
